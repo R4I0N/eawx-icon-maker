@@ -18,6 +18,7 @@
         private bool _sensor;
         private bool _starForge;
         private bool _refit;
+        private bool _generic_hero;
         public bool Rocket
         {
             get => _rocket;
@@ -141,6 +142,16 @@
             set
             {
                 _refit = value;
+                OnPropertyChanged();
+            }
+        }
+
+        public bool GenericHero
+        {
+            get => _generic_hero;
+            set
+            {
+                _generic_hero = value;
                 OnPropertyChanged();
             }
         }

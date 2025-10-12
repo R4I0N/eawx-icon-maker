@@ -82,6 +82,7 @@ namespace IconMakinator.ViewModel
             { "Sensor", new FileDetails{DisplayName = "sensor", OverlayFilePath = "Resources/MiscUnits/units_-_sensor.png"}},
             { "StarForge", new FileDetails{DisplayName = "starforge", OverlayFilePath = "Resources/MiscUnits/units_-_star_forge_refit.png"}},
             { "Refit", new FileDetails{DisplayName = "refit", OverlayFilePath = "Resources/MiscUnits/units_-_weird_refit.png"}},
+            { "GenericHero", new FileDetails{DisplayName = "generic_hero", OverlayFilePath ="Resources/MiscUnits/units_-_generic_commander.png"}},
             //Alphanumeric
             { "RomanOne", new FileDetails{DisplayName = "_i", OverlayFilePath = "Resources/Alphanumeric/units_-_v.1.png"}},
             { "RomanTwo", new FileDetails{DisplayName = "_ii", OverlayFilePath = "Resources/Alphanumeric/units_-_v.2.png"}},

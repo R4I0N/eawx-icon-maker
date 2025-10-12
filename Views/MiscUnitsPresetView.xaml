@@ -6,19 +6,62 @@
              xmlns:local="clr-namespace:IconMakinator.Views"
              mc:Ignorable="d" 
              d:DesignHeight="450" d:DesignWidth="800">
-    <UniformGrid Margin="5,50,5,50" Width="500" Rows="4" Columns="4" HorizontalAlignment="Center" VerticalAlignment="Center">
-        <CheckBox Content="Rocket" IsChecked="{Binding Rocket}" Foreground="{DynamicResource TextForeground}" Margin="5" />
-        <CheckBox Content="Armored" IsChecked="{Binding Armored}" Foreground="{DynamicResource TextForeground}" Margin="5" />
-        <CheckBox Content="Shielded" IsChecked="{Binding Shielded}" Foreground="{DynamicResource TextForeground}" Margin="5" />
-        <CheckBox Content="Armored Shielded" IsChecked="{Binding ArmoredShielded}" Foreground="{DynamicResource TextForeground}" Margin="5" />
-        <CheckBox Content="Battleship" IsChecked="{Binding Battleship}" Foreground="{DynamicResource TextForeground}" Margin="5" />
-        <CheckBox Content="Carrier" IsChecked="{Binding Carrier}" Foreground="{DynamicResource TextForeground}" Margin="5" />
-        <CheckBox Content="Fighter Tender" IsChecked="{Binding FighterTender}" Foreground="{DynamicResource TextForeground}" Margin="5" />
-        <CheckBox Content="Fleet Tender" IsChecked="{Binding FleetTender}" Foreground="{DynamicResource TextForeground}" Margin="5" />
-        <CheckBox Content="Interdictor" IsChecked="{Binding Interdictor}" Foreground="{DynamicResource TextForeground}" Margin="5" />
-        <CheckBox Content="PDF" IsChecked="{Binding Pdf}" Foreground="{DynamicResource TextForeground}" Margin="5" />
-        <CheckBox Content="Sensor" IsChecked="{Binding Sensor}" Foreground="{DynamicResource TextForeground}" Margin="5" />
-        <CheckBox Content="Star Forge Refit" IsChecked="{Binding StarForge}" Foreground="{DynamicResource TextForeground}" Margin="5" />
-        <CheckBox Content="Refit" IsChecked="{Binding Refit}" Foreground="{DynamicResource TextForeground}" Margin="5" />
+    <UniformGrid Margin="5,25,5,10" Width="500" Rows="4" Columns="4" HorizontalAlignment="Center" VerticalAlignment="Center">
+        <StackPanel Orientation="Vertical">
+            <Image Source="pack://application:,,,/UI/MiscUnits/infantry-ship_-_rocket.png" Width="25" Height="25"/>
+            <CheckBox Content="Rocket" IsChecked="{Binding Rocket}" Foreground="{DynamicResource TextForeground}" Margin="5" />
+        </StackPanel>
+        <StackPanel Orientation="Vertical">
+            <Image Source="pack://application:,,,/UI/MiscUnits/units_-_armored.png" Width="25" Height="25"/>
+            <CheckBox Content="Armored" IsChecked="{Binding Armored}" Foreground="{DynamicResource TextForeground}" Margin="5" />
+        </StackPanel>
+        <StackPanel Orientation="Vertical">
+            <Image Source="pack://application:,,,/UI/MiscUnits/units_-_shielded.png" Width="25" Height="25"/>
+            <CheckBox Content="Shielded" IsChecked="{Binding Shielded}" Foreground="{DynamicResource TextForeground}" Margin="5" />
+        </StackPanel>
+        <StackPanel Orientation="Vertical">
+            <Image Source="pack://application:,,,/UI/MiscUnits/units_-_armored_shielded.png" Width="25" Height="25"/>
+            <CheckBox Content="Armored Shielded" IsChecked="{Binding ArmoredShielded}" Foreground="{DynamicResource TextForeground}" Margin="5" />
+        </StackPanel>
+        <StackPanel Orientation="Vertical">
+            <Image Source="pack://application:,,,/UI/MiscUnits/units_-_battleship.png" Width="25" Height="25"/>
+            <CheckBox Content="Battleship" IsChecked="{Binding Battleship}" Foreground="{DynamicResource TextForeground}" Margin="5" />
+        </StackPanel>
+        <StackPanel Orientation="Vertical">
+            <Image Source="pack://application:,,,/UI/MiscUnits/units_-_carrier.png" Width="25" Height="25"/>
+            <CheckBox Content="Carrier" IsChecked="{Binding Carrier}" Foreground="{DynamicResource TextForeground}" Margin="5" />
+        </StackPanel>
+        <StackPanel Orientation="Vertical">
+            <Image Source="pack://application:,,,/UI/MiscUnits/units_-_fighter_tender.png" Width="25" Height="25"/>
+            <CheckBox Content="Fighter Tender" IsChecked="{Binding FighterTender}" Foreground="{DynamicResource TextForeground}" Margin="5" />
+        </StackPanel>
+        <StackPanel Orientation="Vertical">
+            <Image Source="pack://application:,,,/UI/MiscUnits/units_-_fleet_tender.png" Width="25" Height="25"/>
+            <CheckBox Content="Fleet Tender" IsChecked="{Binding FleetTender}" Foreground="{DynamicResource TextForeground}" Margin="5" />
+        </StackPanel>
+        <StackPanel Orientation="Vertical">
+            <Image Source="pack://application:,,,/UI/MiscUnits/units_-_interdictor.png" Width="25" Height="25"/>
+            <CheckBox Content="Interdictor" IsChecked="{Binding Interdictor}" Foreground="{DynamicResource TextForeground}" Margin="5" />
+        </StackPanel>
+        <StackPanel Orientation="Vertical">
+            <Image Source="pack://application:,,,/UI/MiscUnits/units_-_pdf.png" Width="25" Height="25"/>
+            <CheckBox Content="PDF" IsChecked="{Binding Pdf}" Foreground="{DynamicResource TextForeground}" Margin="5" />
+        </StackPanel>
+        <StackPanel Orientation="Vertical">
+            <Image Source="pack://application:,,,/UI/MiscUnits/units_-_sensor.png" Width="25" Height="25"/>
+            <CheckBox Content="Sensor" IsChecked="{Binding Sensor}" Foreground="{DynamicResource TextForeground}" Margin="5" />
+        </StackPanel>
+        <StackPanel Orientation="Vertical">
+            <Image Source="pack://application:,,,/UI/MiscUnits/units_-_star_forge_refit.png" Width="25" Height="25"/>
+            <CheckBox Content="Star Forge Refit" IsChecked="{Binding StarForge}" Foreground="{DynamicResource TextForeground}" Margin="5" />
+        </StackPanel>
+        <StackPanel Orientation="Vertical">
+            <Image Source="pack://application:,,,/UI/MiscUnits/units_-_weird_refit.png" Width="25" Height="25"/>
+            <CheckBox Content="Refit" IsChecked="{Binding Refit}" Foreground="{DynamicResource TextForeground}" Margin="5" />
+        </StackPanel>
+        <StackPanel Orientation="Vertical">
+            <Image Source="pack://application:,,,/UI/MiscUnits/units_-_generic_commander.png" Width="25" Height="25"/>
+            <CheckBox Content="GenericHero" IsChecked="{Binding GenericHero}" Foreground="{DynamicResource TextForeground}" Margin="5"/>
+        </StackPanel>
     </UniformGrid>
 </UserControl>
